@@ -1,0 +1,14 @@
+
+
+.heading > span,.team-expert span,.performance-count,.performance-count h2{
+   
+    color: #1d3f85;
+
+}
+/* Background Color */
+.batton,.discount-offer:before,.pricing-plans-data:before,.pricing-plans-data.two i,
+.client-reviews i,.location:before,.swal-modal:before{
+
+    background-color:#1d3f85 ;
+
+}

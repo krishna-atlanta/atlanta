@@ -1,0 +1,17 @@
+# security.txt for atlantasys.com
+
+# Contact Information
+Contact: mailto:enquiry@atlantasys.com
+Contact: https://atlantasys.com/contact
+
+# Preferred Language
+Preferred-Languages: en
+
+# Disclosure Policy (optional)
+Policy: https://atlantasys.com/privacy-policy
+
+# Hiring Information (optional)
+Hiring: https://atlantasys.com/career
+
+# Expires (optional, use ISO 8601 date format)
+Expires: 2025-01-01T00:00:00Z

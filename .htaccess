@@ -1,0 +1,18 @@
+<IfModule mod_headers.c>
+    Header always unset Permissions-Policy
+    Header always set Permissions-Policy "geolocation=(self)"
+</IfModule>
+
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L]
+
+RewriteCond %{HTTP_HOST} ^atlantasys\.com [NC]
+RewriteCond %{SERVER_PORT} 80
+RewriteRule ^(.*)$ https://www.atlantasys.com/$1 [R,L]
+
+RewriteRule ^index\.php/product-details/ais-140/?$ /product/wp-30l [R=301,L]
+
+php_value upload_max_filesize 20M
+php_value post_max_size 20M
